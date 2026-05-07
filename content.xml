@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260507135615R0OC01</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260507135615Y0VN1N</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SDA 4º ESO BIOLOGÍA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>INMACULADA LÓPEZ FERNÁNDEZ</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SDA 4º ESO BIOLOGÍA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778060777895</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-84o70wvmk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SdA Matemáticas 4º ESO FUNCIONES</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SdA Matemáticas 4º ESO FUNCIONES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-84o70wvmk</odePageId>
+      <odeBlockId>block-motvgnmj-uew9ewymu</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-84o70wvmk</odePageId>
+          <odeBlockId>block-motvgnmj-uew9ewymu</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmj-qvq7gq3q4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/6b6feb95f7e1d628fad4bac79882df39.jpeg" width="607" height="780" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmj-qvq7gq3q4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/6b6feb95f7e1d628fad4bac79882df39.jpeg\" width=\"607\" height=\"780\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-laoov85b7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. PRESENTACIÓN</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. PRESENTACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-laoov85b7</odePageId>
+      <odeBlockId>block-motvgnmk-9ffboch08</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-laoov85b7</odePageId>
+          <odeBlockId>block-motvgnmk-9ffboch08</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-z9mbmo25r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background: #f3e5f5; padding: 20px; border-radius: 15px;">
+<h2 style="color: #6a1b9a;">Genética de la vida</h2>
+<p>En esta situación de aprendizaje vamos a aprender sobre genética y sobre cómo determina las características de los seres vivos.</p>
+<p>Utilizaréis herramientas digitales:</p>
+<p>- Canva para crear presentaciones gráficas.</p>
+<p>- Phet Simulations para recrear simulaciones interactivas.</p>
+<p></p>
+<p>Finalmente, crearéis una presentación final y la expondréis en clase con las conclusiones obtenidas.</p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-z9mbmo25r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background: #f3e5f5; padding: 20px; border-radius: 15px;\">\n<h2 style=\"color: #6a1b9a;\">Genética de la vida</h2>\n<p>En esta situación de aprendizaje vamos a aprender sobre genética y sobre cómo determina las características de los seres vivos.</p>\n<p>Utilizaréis herramientas digitales:</p>\n<p>- Canva para crear presentaciones gráficas.</p>\n<p>- Phet Simulations para recrear simulaciones interactivas.</p>\n<p></p>\n<p>Finalmente, crearéis una presentación final y la expondréis en clase con las conclusiones obtenidas.</p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-rb7wvdvvx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. ¿QUÉ VAS A APRENDER?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿QUÉ VAS A APRENDER?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-rb7wvdvvx</odePageId>
+      <odeBlockId>block-motvgnmk-tjviavrz4</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-rb7wvdvvx</odePageId>
+          <odeBlockId>block-motvgnmk-tjviavrz4</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-ith93alvj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background: #e3f2fd; padding: 20px; border-radius: 15px;">
+<h3 style="color: #1565c0;">🎯 ¿Qué vas a aprender?</h3>
+<ul>
+<li>Herencia de los caracteres</li>
+<li>Representar cruces genéticos</li>
+<li>Usar Phet Simulations</li>
+<li>Crear productos digitales</li>
+</ul>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-ith93alvj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background: #e3f2fd; padding: 20px; border-radius: 15px;\">\n<h3 style=\"color: #1565c0;\">🎯 ¿Qué vas a aprender?</h3>\n<ul>\n<li>Herencia de los caracteres</li>\n<li>Representar cruces genéticos</li>\n<li>Usar Phet Simulations</li>\n<li>Crear productos digitales</li>\n</ul>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-rb7wvdvvx</odePageId>
+      <odeBlockId>block-motvgnmk-ujlk3e61x</odeBlockId>
+      <blockName>Phet Simulations</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-rb7wvdvvx</odePageId>
+          <odeBlockId>block-motvgnmk-ujlk3e61x</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-it6ki3cvt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.youtube.com/watch?v=qFGCrghpmTg" title="">https://www.youtube.com/watch?v=qFGCrghpmTg</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-it6ki3cvt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.youtube.com/watch?v=qFGCrghpmTg\" title=\"\">https://www.youtube.com/watch?v=qFGCrghpmTg</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-2yyurkwjq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-2yyurkwjq</odePageId>
+      <odeBlockId>block-motvgnmk-gjf7lnlqd</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-2yyurkwjq</odePageId>
+          <odeBlockId>block-motvgnmk-gjf7lnlqd</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-mmbu0ibc3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background: #e8f5e9; padding: 20px; border-radius: 15px;">
+<h3 style="color: #2e7d32;">🎨 Producto final</h3>
+<p>Crearás un <strong>póster o presentación en Canva</strong> donde:</p>
+<ul>
+<li>Se muestren los resultados de los cruces</li>
+<li>Explicar cómo se heredan los rasgos<br /></li>
+<li>Expliques conclusiones de genética</li>
+</ul>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-mmbu0ibc3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background: #e8f5e9; padding: 20px; border-radius: 15px;\">\n<h3 style=\"color: #2e7d32;\">🎨 Producto final</h3>\n<p>Crearás un <strong>póster o presentación en Canva</strong> donde:</p>\n<ul>\n<li>Se muestren los resultados de los cruces</li>\n<li>Explicar cómo se heredan los rasgos<br /></li>\n<li>Expliques conclusiones de genética</li>\n</ul>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-xyyr2fwxh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. SEGURIDAD DIGITAL</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. SEGURIDAD DIGITAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-xyyr2fwxh</odePageId>
+      <odeBlockId>block-motvgnmk-xy6jxz0dr</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-xyyr2fwxh</odePageId>
+          <odeBlockId>block-motvgnmk-xy6jxz0dr</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-fd923vy50</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div style="background: #ffebee; padding: 20px; border-radius: 15px;">
+<h3 style="color: #c62828;">🔐 Seguridad digital</h3>
+<ul>
+<li>No compartir datos personales</li>
+<li>Respetar derechos de autor</li>
+<li>Usar imágenes con licencia</li>
+<li>Uso responsable de internet</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<div style=\"background: #ffebee; padding: 20px; border-radius: 15px;\">\n<h3 style=\"color: #c62828;\">🔐 Seguridad digital</h3>\n<ul>\n<li>No compartir datos personales</li>\n<li>Respetar derechos de autor</li>\n<li>Usar imágenes con licencia</li>\n<li>Uso responsable de internet</li>\n</ul>\n</div>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-pwzvt5t9n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. RECURSOS</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. RECURSOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-pwzvt5t9n</odePageId>
+      <odeBlockId>block-motvgnmk-wo53girct</odeBlockId>
+      <blockName>5. RECURSOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-pwzvt5t9n</odePageId>
+          <odeBlockId>block-motvgnmk-wo53girct</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-rsp3lnv8j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background: #fff8e1; padding: 20px; border-radius: 15px;">
+<h3 style="color: #f9a825;">📚 Recursos</h3>
+<p><a href="https://padlet.com/ilopfer195l/presentation-3h6dbins74psgr8i" target="_blank" rel="noopener" title="">https://padlet.com/ilopfer195l/presentation-3h6dbins74psgr8i</a></p>
+<p></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-rsp3lnv8j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background: #fff8e1; padding: 20px; border-radius: 15px;\">\n<h3 style=\"color: #f9a825;\">📚 Recursos</h3>\n<p><a href=\"https://padlet.com/ilopfer195l/presentation-3h6dbins74psgr8i\" target=\"_blank\" rel=\"noopener\" title=\"\">https://padlet.com/ilopfer195l/presentation-3h6dbins74psgr8i</a></p>\n<p></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-xkkb1r36i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. ACTIVIDADES</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. ACTIVIDADES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-xkkb1r36i</odePageId>
+      <odeBlockId>block-motvgnmk-0lzt4hc56</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-xkkb1r36i</odePageId>
+          <odeBlockId>block-motvgnmk-0lzt4hc56</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-ue77wcdor</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background: #eceff1; padding: 20px; border-radius: 15px;">
+<h3 style="color: #37474f;">🗓️ Actividades</h3>
+<ul>
+<li><strong>Sesión 1:</strong> Introducción teórica</li>
+<li><strong>Sesión 2:</strong> Phet Simulation</li>
+<li><strong>Sesión 3: </strong>Producto final</li>
+<li><strong>Sesión 4:</strong> Exposición<br /></li>
+</ul>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-ue77wcdor","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background: #eceff1; padding: 20px; border-radius: 15px;\">\n<h3 style=\"color: #37474f;\">🗓️ Actividades</h3>\n<ul>\n<li><strong>Sesión 1:</strong> Introducción teórica</li>\n<li><strong>Sesión 2:</strong> Phet Simulation</li>\n<li><strong>Sesión 3: </strong>Producto final</li>\n<li><strong>Sesión 4:</strong> Exposición<br /></li>\n</ul>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-xkkb1r36i</odePageId>
+      <odeBlockId>block-motvgnmk-gjctdejh6</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-xkkb1r36i</odePageId>
+          <odeBlockId>block-motvgnmk-gjctdejh6</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-bp3gzmp2h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-02 a las 11.19.02.png" width="1470" height="811" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-bp3gzmp2h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-02 a las 11.19.02.png\" width=\"1470\" height=\"811\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-5v2mbl6fz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. EVALUACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-5v2mbl6fz</odePageId>
+      <odeBlockId>block-motvgnmk-e2hyypz4o</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-5v2mbl6fz</odePageId>
+          <odeBlockId>block-motvgnmk-e2hyypz4o</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-ub8fyim5c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>📊 Rúbrica del producto final</h3>
+<h3>🎯 Autoevaluación del aprendizaje</h3>
+<p>Puntúa del 1 (muy bajo) al 5 (muy alto).</p>
+<p>- Comprendo los conceptos de genética 1 2 3 4 5 </p>
+<p>- He participado activamente en el grupo 1 2 3 4 5</p>
+<p>- He utilizado bien las herramientas digitales 1 2 3 4 5</p>
+<p>- He aportado ideas al trabajo 1 2 3 4 5</p>
+<p>- Me he organizado bien 1 2 3 4 5 </p>
+<p></p>
+<p><strong>Reflexiona: </strong></p>
+<p>- Lo que mejor he hecho:</p>
+<p>- Lo que debo mejorar:</p>
+<p>- ¡Cómo puedo mejorar?:<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-ub8fyim5c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>📊 Rúbrica del producto final</h3>\n<h3>🎯 Autoevaluación del aprendizaje</h3>\n<p>Puntúa del 1 (muy bajo) al 5 (muy alto).</p>\n<p>- Comprendo los conceptos de genética 1 2 3 4 5 </p>\n<p>- He participado activamente en el grupo 1 2 3 4 5</p>\n<p>- He utilizado bien las herramientas digitales 1 2 3 4 5</p>\n<p>- He aportado ideas al trabajo 1 2 3 4 5</p>\n<p>- Me he organizado bien 1 2 3 4 5 </p>\n<p></p>\n<p><strong>Reflexiona: </strong></p>\n<p>- Lo que mejor he hecho:</p>\n<p>- Lo que debo mejorar:</p>\n<p>- ¡Cómo puedo mejorar?:<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-5v2mbl6fz</odePageId>
+      <odeBlockId>block-motvgnmk-5znbd1djb</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-5v2mbl6fz</odePageId>
+          <odeBlockId>block-motvgnmk-5znbd1djb</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-56b9dtfu8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>RÚBRICA DEL PRODUCTO FINAL<img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-07 a las 13.52.39.png" width="1096" height="1196" alt="" /></strong></p>
+<p><strong></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-56b9dtfu8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>RÚBRICA DEL PRODUCTO FINAL<img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-07 a las 13.52.39.png\" width=\"1096\" height=\"1196\" alt=\"\" /></strong></p>\n<p><strong></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-wbbddtfsu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-wbbddtfsu</odePageId>
+      <odeBlockId>block-motvgnmk-e8mxwznez</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-wbbddtfsu</odePageId>
+          <odeBlockId>block-motvgnmk-e8mxwznez</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-g6lto93q3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div style="background: #ede7f6; padding: 20px; border-radius: 15px;">
+<h3 style="color: #4527a0;">📘 Guía didáctica</h3>
+<p>Se aplican principios DUA:</p>
+<ul>
+<li>Múltiples formas de representación</li>
+<li>Múltiples formas de expresión</li>
+<li>Múltiples formas de implicación</li>
+</ul>
+<p>Las actividades están relacionadas con los criterios de evaluación y adaptadas al alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<div style=\"background: #ede7f6; padding: 20px; border-radius: 15px;\">\n<h3 style=\"color: #4527a0;\">📘 Guía didáctica</h3>\n<p>Se aplican principios DUA:</p>\n<ul>\n<li>Múltiples formas de representación</li>\n<li>Múltiples formas de expresión</li>\n<li>Múltiples formas de implicación</li>\n</ul>\n<p>Las actividades están relacionadas con los criterios de evaluación y adaptadas al alumnado.</p>\n</div>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-motvgnmj-d2du1qels</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. CRÉDITOS</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-motvgnmj-d2du1qels</odePageId>
+      <odeBlockId>block-motvgnmk-7a6dlk985</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-motvgnmj-d2du1qels</odePageId>
+          <odeBlockId>block-motvgnmk-7a6dlk985</odeBlockId>
+          <odeIdeviceId>idevice-motvgnmk-tc9aiwg3p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="background: #fafafa; padding: 20px; border-radius: 15px;">
+<h3>© Créditos</h3>
+<p><strong>Autor:</strong> Inmaculada López Fernández</p>
+<p><strong>Licencia:</strong> CC BY-SA</p>
+<p><strong>Descripción:</strong> SdA Biología 4º ESO Genética</p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-motvgnmk-tc9aiwg3p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"background: #fafafa; padding: 20px; border-radius: 15px;\">\n<h3>© Créditos</h3>\n<p><strong>Autor:</strong> Inmaculada López Fernández</p>\n<p><strong>Licencia:</strong> CC BY-SA</p>\n<p><strong>Descripción:</strong> SdA Biología 4º ESO Genética</p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
